@@ -41,18 +41,18 @@ options:
     --version                    Show version.
 """
 
-from docopt import docopt
 from __future__ import annotations
 
 import collections
 from dataclasses import dataclass
+from docopt import docopt
 import pathlib
 import re
 import sys
 from typing import Dict, Iterable, List, Optional, Tuple
 
 
-__version__ = "2025-09-16T1354Z"
+__version__ = "2025-09-16T1531Z"
 
 
 @dataclass
